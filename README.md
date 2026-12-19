@@ -77,3 +77,7 @@ The whistle needs the **"Anomalous bike"** artefact in your inventory:
 | First / third person | V |
 | Refuel | stand by the moped, then "Refuel the moped" on a fuel canister in your inventory |
 | Repair | repair kit from your inventory (3000 RU at a technician), or hold F next to a technician |
+
+---
+
+Мод сделан вместе с [Claude](https://claude.ai) (Anthropic). / Made together with Claude by Anthropic.
