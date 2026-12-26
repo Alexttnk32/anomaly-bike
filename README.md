@@ -28,7 +28,7 @@
 - Топливо: заправка из канистры или керосином
 - Падения при сильных ударах и переворотах
 - Поломки, ремкомплект и ремонт у техника
-- Свои модели, звуки двигателей, пыль из-под колёс, фара
+- Свои модели, звуки двигателей, пыль из-под колёс, фара и налобный фонарик
 - Русский и английский языки
 
 ### Что нужно
@@ -41,7 +41,7 @@
 3. Включите мод **Anomaly Bike** галочкой. Держите его внизу списка, чтобы другие моды его не перекрывали.
 4. Запустите игру.
 
-**Обновление с 1.0:** при установке выберите «Заменить» (Replace). Ваш мопед станет Веспой.
+**Обновление со старой версии:** при установке выберите «Заменить» (Replace). Мопед из версии 1.0 станет Веспой.
 
 ### Как получить Веспу
 Поговорите с главой своей группировки: «Есть для меня срочное дело?» Он попросит отвезти документ учёному на юге Зоны и отдаст мопед насовсем. Если ваша группировка враждует с учёными, адресатом будет дружественный сталкер. У Ренегатов, Монолита и Греха этого задания нет.
@@ -56,8 +56,12 @@
 | Багажник | удерживать F |
 | Газ, назад, руль | W, S, A, D |
 | Вид от 1-го / 3-го лица | V |
+| Фара мотоцикла | L |
+| Налобный фонарик на ходу | удерживать L (нужен фонарик в слоте и заряженная батарея) |
 | Заправить | в инвентаре на канистре с топливом или керосине: «Заправить мотоцикл», стоя рядом с ним |
 | Починить | ремкомплект из инвентаря (3000 RU у техника) или удерживать F рядом с техником |
+
+L здесь означает клавишу фонарика из настроек игры.
 
 ## English
 
@@ -83,7 +87,7 @@ The **Jawa** also ignores anomalies: while you ride, they touch neither it nor y
 - Fuel: refill from a fuel canister or with kerosene
 - You fall off in hard crashes and rollovers
 - Breakdowns, a repair kit and repairs at technicians
-- Its own models and engine sounds, wheel dust, headlight
+- Its own models and engine sounds, wheel dust, headlight and headlamp
 - English and Russian
 
 ### Requirements
@@ -96,7 +100,7 @@ The **Jawa** also ignores anomalies: while you ride, they touch neither it nor y
 3. Tick **Anomaly Bike**. Keep it near the bottom of the list so other mods do not override it.
 4. Start the game.
 
-**Updating from 1.0:** choose "Replace" when installing. Your moped becomes the Vespa.
+**Updating from an older version:** choose "Replace" when installing. A moped from 1.0 becomes the Vespa.
 
 ### Getting the Vespa
 Talk to the leader of your faction: "Got anything urgent for me?" He asks you to take a document to a scientist in the south of the Zone and lets you keep the moped. If your faction is at war with the scientists, the addressee is a friendly stalker. Renegades, Monolith and Sin have no such errand.
@@ -111,8 +115,12 @@ The whistle works while the bike's artefact is in your inventory.
 | Trunk | hold F |
 | Throttle, reverse, steering | W, S, A, D |
 | First / third person | V |
+| Headlight | L |
+| Your headlamp while riding | hold L (needs a headlamp in its slot and a charged battery) |
 | Refuel | stand by the bike, then "Refuel the bike" on a fuel canister or kerosene in your inventory |
 | Repair | repair kit from your inventory (3000 RU at a technician), or hold F next to a technician |
+
+L here means the torch key from the game settings.
 
 ---
 
